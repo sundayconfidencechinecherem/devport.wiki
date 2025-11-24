@@ -4,11 +4,11 @@
 Define the core project identity before any coding begins.
 
 ### Acceptance Criteria
-- Project name finalized  
-- Elevator pitch written (1 sentence that explains value)  
-- Unique Value Proposition defined (what makes it different)  
-- Biggest risk identified and mitigation plan created  
 
+- [x] Project name finalized
+- [x] Elevator pitch written (1 sentence that explains value)
+- [x] Unique Value Proposition defined (what makes it different)
+- [x] Biggest risk identified and mitigation plan created
 ---
 
 # ISSUE 1 — DONE 
