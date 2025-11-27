@@ -1,5 +1,5 @@
 
-# ISSUES 7 — Folder Structure Architecture
+# ISSUES 9 — Folder Structure Architecture
 
 ### Description
 Create organized, scalable folder structure following Atomic Design methodology and Next.js 14 best practices.
