@@ -1,4 +1,4 @@
-# ISSUE 1 — Project Identity Definition
+# ISSUE 3 — Project Identity Definition
 
 ### Description
 Define the core project identity before any coding begins.
