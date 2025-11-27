@@ -1,4 +1,4 @@
-# ISSUE 5 — Component Design System
+# ISSUE 7 — Component Design System
 
 ### Description
 Create reusable design components following Atomic Design methodology for consistent, scalable UI development.
