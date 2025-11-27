@@ -1,4 +1,4 @@
-# ISSUE 4 — Color Palette & Design Tokens
+# ISSUE 6 — Color Palette & Design Tokens
 
 ### Description
 Establish the core visual design system foundation with consistent colors, typography, and design tokens.
