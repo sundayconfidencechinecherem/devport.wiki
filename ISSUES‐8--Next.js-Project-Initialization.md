@@ -1,5 +1,5 @@
 
-# ISSUES 6 — Next.js Project Initialization
+# ISSUES 8 — Next.js Project Initialization
 
 ### Description
 Initialize the Next.js project with proper tooling, TypeScript, and development environment setup.
