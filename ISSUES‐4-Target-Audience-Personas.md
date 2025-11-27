@@ -1,4 +1,4 @@
-# ISSUE 2 — Target Audience Personas
+# ISSUE 4 — Target Audience Personas
 
 ## Description
 Create detailed user personas for who will use the portfolio.
